@@ -50,7 +50,7 @@ Output:
 Technology
 ▶️ How to Run
 Clone the repository:
-git clone https://github.com/your-username/your-repo-name.git
+git clone (https://github.com/KALPESHM7/Classification-of-Text-Documents-using-Naive-Bayes)
 Navigate to the folder:
 cd your-repo-name
 Install dependencies:
